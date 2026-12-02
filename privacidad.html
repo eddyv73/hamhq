@@ -14,7 +14,7 @@
     <img src="icon.png" alt="Icono de Ham HQ">
     <div>
       <h1>Política de privacidad</h1>
-      <p>Privacy policy · Última actualización / Last updated: 2 de diciembre de 2026</p>
+      <p>Privacy policy · Última actualización / Last updated: 2 de diciembre de 2026 (versión 1.0)</p>
     </div>
   </header>
   <nav>
@@ -32,15 +32,15 @@
     <h3>Ubicación</h3>
     <p>Si das permiso (solo mientras usas la app), Ham HQ usa tu ubicación para calcular tu QTH: línea gris, pases de satélite, qué emisoras deberían oírse y el clima local. También puedes escribir tu ubicación a mano y negar el permiso. Tu ubicación exacta nunca sale del dispositivo: para el clima se envía al proveedor meteorológico una coordenada aproximada (redondeada a unos 11 km) y para el METAR solo un área de grados enteros.</p>
     <h3>Indicativo</h3>
-    <p>Si escribes tu indicativo en «¿Quién me oye?», se envía a PSKReporter para pedir los reportes de recepción de tu señal. Los indicativos son públicos en el servicio de radioaficionados. No se envía nada si no usas esa función.</p>
+    <p>Si escribes tu indicativo, se guarda solo en tu dispositivo para mostrarlo en la app. No se envía a ningún servicio.</p>
     <h3>Cámara</h3>
     <p>Solo para la guía de realidad aumentada que te ayuda a apuntar hacia un satélite. La imagen no se graba ni se envía a ningún lado.</p>
     <h3>Notificaciones</h3>
-    <p>Las alertas (pases, línea gris, spots, clima espacial, concursos) son notificaciones locales que genera tu propio dispositivo. Son opcionales y no pasan por ningún servidor nuestro.</p>
-    <h3>Log, ajustes y widgets</h3>
-    <p>Tu log de contactos, tus ajustes y los datos de los widgets se guardan solo en tu dispositivo. Con Apple Watch, el iPhone le pasa esos datos al reloj directamente.</p>
+    <p>Las alertas de pases de satélite son notificaciones locales que genera tu propio dispositivo. Son opcionales y no pasan por ningún servidor nuestro.</p>
+    <h3>Log y ajustes</h3>
+    <p>Tu log de contactos y tus ajustes se guardan solo en tu dispositivo.</p>
     <h3>Compras</h3>
-    <p>La compra de Ham HQ Pro la procesa Apple. La app no recibe ni guarda tus datos de pago.</p>
+    <p>La app es gratuita y no tiene compras.</p>
   </div>
 
   <h2>Servicios externos que consulta la app</h2>
@@ -50,13 +50,10 @@
     <tr><th>Servicio</th><th>Para qué</th><th>Qué se envía</th></tr>
     <tr><td>Proveedor meteorológico</td><td>Clima de tu QTH</td><td>Coordenada aproximada (redondeada a ~11 km)</td></tr>
     <tr><td>aviationweather.gov (NOAA)</td><td>METAR cercano</td><td>Área aproximada (grados enteros)</td></tr>
-    <tr><td>PSKReporter</td><td>«¿Quién me oye?»</td><td>Tu indicativo, solo si usas esa función</td></tr>
     <tr><td>NOAA SWPC y NESDIS</td><td>Clima espacial e imágenes de satélite</td><td>Nada</td></tr>
-    <tr><td>CelesTrak, AMSAT</td><td>Órbitas de satélites</td><td>Nada</td></tr>
+    <tr><td>CelesTrak, AMSAT, tle.ivanstanojevic.me</td><td>Órbitas de satélites</td><td>Nada</td></tr>
     <tr><td>EiBi</td><td>Horarios de onda corta</td><td>Nada</td></tr>
-    <tr><td>HamQTH</td><td>DX Cluster</td><td>Nada</td></tr>
-    <tr><td>POTA</td><td>Spots de Parks on the Air</td><td>Nada</td></tr>
-    <tr><td>Fuentes de noticias (ARRL, AMSAT, DX-World y otras)</td><td>Noticias</td><td>Nada</td></tr>
+    <tr><td>Fuentes de noticias (ARRL, AMSAT, DX-World, URE)</td><td>Noticias</td><td>Nada</td></tr>
   </table>
   </div>
 
@@ -78,15 +75,15 @@
     <h3>Location</h3>
     <p>If you allow it (only while using the app), Ham HQ uses your location to compute your QTH: greyline, satellite passes, which stations should be audible, and local weather. You can also enter your location by hand and deny the permission. Your exact location never leaves the device: the weather provider receives an approximate coordinate (rounded to about 11 km), and the METAR lookup only a whole-degree area.</p>
     <h3>Callsign</h3>
-    <p>If you enter your callsign in “Who hears me?”, it is sent to PSKReporter to request reception reports of your signal. Amateur radio callsigns are public. Nothing is sent if you don't use that feature.</p>
+    <p>If you enter your callsign, it is stored only on your device to show it in the app. It is not sent to any service.</p>
     <h3>Camera</h3>
     <p>Only for the augmented-reality guide that helps you point at a satellite. The image is never recorded or sent anywhere.</p>
     <h3>Notifications</h3>
-    <p>Alerts (passes, greyline, spots, space weather, contests) are local notifications created by your own device. They are optional and do not go through any server of ours.</p>
-    <h3>Log, settings and widgets</h3>
-    <p>Your contact log, settings and widget data are stored only on your device. With Apple Watch, the iPhone sends that data directly to the watch.</p>
+    <p>Satellite pass alerts are local notifications created by your own device. They are optional and do not go through any server of ours.</p>
+    <h3>Log and settings</h3>
+    <p>Your contact log and settings are stored only on your device.</p>
     <h3>Purchases</h3>
-    <p>The Ham HQ Pro purchase is processed by Apple. The app never receives or stores your payment details.</p>
+    <p>The app is free and has no purchases.</p>
   </div>
 
   <h2>External services the app contacts</h2>
@@ -96,13 +93,10 @@
     <tr><th>Service</th><th>Purpose</th><th>What is sent</th></tr>
     <tr><td>Weather provider</td><td>Weather at your QTH</td><td>Approximate coordinate (rounded to ~11 km)</td></tr>
     <tr><td>aviationweather.gov (NOAA)</td><td>Nearby METAR</td><td>Approximate area (whole degrees)</td></tr>
-    <tr><td>PSKReporter</td><td>“Who hears me?”</td><td>Your callsign, only if you use that feature</td></tr>
     <tr><td>NOAA SWPC and NESDIS</td><td>Space weather and satellite imagery</td><td>Nothing</td></tr>
-    <tr><td>CelesTrak, AMSAT</td><td>Satellite orbits</td><td>Nothing</td></tr>
+    <tr><td>CelesTrak, AMSAT, tle.ivanstanojevic.me</td><td>Satellite orbits</td><td>Nothing</td></tr>
     <tr><td>EiBi</td><td>Shortwave schedules</td><td>Nothing</td></tr>
-    <tr><td>HamQTH</td><td>DX Cluster</td><td>Nothing</td></tr>
-    <tr><td>POTA</td><td>Parks on the Air spots</td><td>Nothing</td></tr>
-    <tr><td>News feeds (ARRL, AMSAT, DX-World and others)</td><td>News</td><td>Nothing</td></tr>
+    <tr><td>News feeds (ARRL, AMSAT, DX-World, URE)</td><td>News</td><td>Nothing</td></tr>
   </table>
   </div>
 
